@@ -1,0 +1,5 @@
+[${group_name}]
+%{ for ip in group_hosts ~}
+${split("/", ip)[0]}
+%{ endfor ~}
+
